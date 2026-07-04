@@ -1,0 +1,48 @@
+FicVsRegret :
+N - Global
+utils - Global
+Lipschitz_fn - Global
+
+iter - level 0
+action1 - placeholder, updated at level 1
+strategySum1 - placeholder, accumulated at level 2
+regretSum1 - placeholder, updated at level 1, accessed at level 2
+regrets1 - placeholder, accumulated at level 1
+
+action2 - placeholder, updated at level 2
+frequency1 - placeholder
+frequency2 - placeholder
+
+isLogit - flag
+eps - Global
+
+PlayWithInternalRegret : 
+N - Global
+utils - Global
+Lipschitz_fn - Global
+mu - Global
+pastAction - relay
+strategySum - relay
+regretSum - updated at level 0
+regrets - updated at level 0
+oppAction - accessed at level 0
+t - accessed at level 0
+isAsym - flag
+
+getStrategyFromRegrets: 
+N - Global
+Lipschitz_fn - Global 
+mu - Global
+pastAction - accessed at level 0
+strategySum - updated at level 0
+regretSum - accessed at level 0
+t - accessed at level 0
+
+train_fict: 
+N - Global
+utils - Global
+oppAction - relay
+oppFrequency - relay
+myFrequency - updated at level 0
+
+getFicStrategy: 
